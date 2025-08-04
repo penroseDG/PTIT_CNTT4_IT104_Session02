@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Danh Bạ</title>
+</head>
+<body>
+    <script>
+        const phoneBooks = [];
+        function addContact(name, phone, email) {
+            const contact = {
+                name: name,
+                phone: phone,
+                email: email
+            };
+            phoneBooks.push(contact);
+        }
+        function displayContact() {
+            console.log("---- Danh ba dien thoai  -----");
+            if (phoneBooks.length === 0) {
+                console.log(" Danh ba trong .");
+            } else {
+                phoneBooks.forEach((contact, index) => {
+                    console.log(`${index + 1}. HoVaTen: ${contact.name}, SĐT: ${contact.phone}, Email: ${contact.email}`);
+                });
+            }
+        }
+        let count = +prompt("Nhap so lien he muon them ?");
+        for (let i = 0; i < count; i++) {
+            let name = prompt(`Nhap so thu tu  ${i + 1}:`);
+            let phone = prompt(`Nhap ten nguoi lien he  ${name}:`);
+            let email = prompt(`Nhap email cua  ${name}:`);
+
+            addContact(name, phone, email);
+        }
+        displayContact();
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function greetingWithWeather(name , weather) {
+                if( weather === "sunny"){
+                     alert(`hello !!! good morning ${name} , today is a good day `);
+                     return ;
+                }else if ( weather === "rainy"){
+                     alert(` hello !!! today will be rain , bring your umbrella ${name}`);
+                     return ;
+                } else if (weather === "cloudy"){
+                   alert(` hello !!! ${name} i don't know the weather today , have a good day sir `); 
+                     return;
+                } else {
+                    alert` shut up and stand in your home ${name}`;
+                    return ; 
+                }
+        }
+        let name = +prompt(" nhap ten cua ban vao day ");
+        let weather = +prompt("nhap tinh trang thoi tiet ngoai kia ");
+        greetingWithWeather(name , weather);
+    </script> 
+</body>
+</html>

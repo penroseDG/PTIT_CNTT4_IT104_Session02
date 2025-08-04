@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function groupAnagrams(arr) {
+    let map = new Map();
+    for (let i = 0; i < arr.length; i++) {
+        let word = arr[i];
+        let key = [...word].sort().join("");
+        if (!map.has(key)) {
+            map.set(key, []);
+        }
+        map.get(key).push(word);
+    }
+    return [...map.values()];
+}
+let input = ["eat", "tea", "tan", "ate", "nat", "bat"];
+let result = groupAnagrams(input);
+console.log(result);
+
+    </script>
+</body>
+</html>
+https://github.com/penroseDG/reactJS-.git
